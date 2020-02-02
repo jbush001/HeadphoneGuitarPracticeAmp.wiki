@@ -1,3 +1,2 @@
 * [[Toolchain Notes]]
 * [[Datasheets]]
-* [[Misc]]
