@@ -4,7 +4,7 @@
 Mac
 ```
 brew tap ArmMbed/homebrew-formulae
-brew install arm-none-eabi-gcc
+brew install arm-none-eabi-gcc stlink
 ```
 
 Ubuntu
