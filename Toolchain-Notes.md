@@ -1,9 +1,15 @@
 * <https://www.amazon.com/Aideepen-ST-Link-Programming-Emulator-Downloader/dp/B01J7N3RE6>
 * <https://github.com/texane/stlink>
 
+Mac
 ```
 brew tap ArmMbed/homebrew-formulae
 brew install arm-none-eabi-gcc
+```
+
+Ubuntu
+```
+sudo apt-get install gcc-arm-linux-gnueabi g++-arm-linux-gnueabi binutils-arm-linux-gnueabi
 ```
 
 Or...
