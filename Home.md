@@ -1,3 +1,3 @@
 * [[Datasheets]]
 * [[Pin Mappings]]
-* [Power Estimates](https://docs.google.com/spreadsheets/d/e/2PACX-1vStqmcfWOin3CkZk2Pho8av4QM6gjcjO9OcAogbV0khbpMnWCOeNyBFt6qctO5NRRFlWwGh1tLOwdTV/pubhtml)
+* [Power Estimates](https://docs.google.com/spreadsheets/d/1frfL-f9P_O9WUvhhhZQwN9Yam_QKPLDXi_brNXOO9EI/edit?usp=sharing)
