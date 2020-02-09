@@ -9,10 +9,10 @@
 | PA15 | I2S3_WS  | AF6 | DAC Audio (slave) |
 | PB3  | I2S3_CK  | AF6       | DAC Audio (slave) |
 | PB5  | I2S3_SD  | AF6       | DAC Audio (slave) |
-| PB7  | GPI SW1  |  | 
-| PB11 | GPO LED  |   |
+| PB7  | GPI SW1  | AF0 | 
+| PB11 | GPO LED  | AF0  |
 | PB12 | I2S2_WS  | AF5 | ADC Audio (slave) |
 | PB15 | I2S2_SD  | AF5 | ADC Audio (slave) |
-| PC13 | GPI SW2 | 
-| PC14 | GPI SW3 |
-| PC15 | GPI SW4 |
+| PC13 | GPI SW2 | AF0 |
+| PC14 | GPI SW3 | AF0 |
+| PC15 | GPI SW4 | AF0 |
