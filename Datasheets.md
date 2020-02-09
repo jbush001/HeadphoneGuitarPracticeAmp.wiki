@@ -7,4 +7,5 @@
 * [bq2409x Single-Input, Single Cell Li-Ion and Li-Pol Battery Charger](http://www.ti.com/lit/ds/symlink/bq24090.pdf)
 * [OPAx340 Single-Supply, Rail-to-Rail Operational Amplifiers](http://www.ti.com/lit/ds/symlink/opa340.pdf)
 * [WM8731 Datasheet](https://statics.cirrus.com/pubs/proDatasheet/WM8731_v4.9.pdf)
-* [TPS56220x Voltage Regulator](http://www.ti.com/lit/ds/symlink/tps562201.pdf)
+* [SPX3819
+500mA Low-Noise LDO Voltage Regulator](https://www.maxlinear.com/ds/spx3819.pdf)
