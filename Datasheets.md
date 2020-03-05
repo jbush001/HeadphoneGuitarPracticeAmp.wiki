@@ -1,4 +1,4 @@
-* [STM32G473CEx Datasheet](https://www.st.com/resource/en/datasheet/stm32g473cb.pdf)
+* [STM32G474CEx Datasheet](https://www.st.com/resource/en/datasheet/stm32g474cb.pdf)
 * [STM32G4xx Reference Manual](https://www.st.com/content/ccc/resource/technical/document/reference_manual/group0/7c/b0/25/29/1b/a2/42/b2/DM00355726/files/DM00355726.pdf/jcr:content/translations/en.DM00355726.pdf)
 * [Getting started with STM32G4 Series hardware development](https://www.st.com/content/ccc/resource/technical/document/application_note/group1/27/e5/47/d6/d9/40/4d/e4/DM00442716/files/DM00442716.pdf/jcr:content/translations/en.DM00442716.pdf)
 * [STM32 Cortex-M4 Programming Manual](https://www.st.com/content/ccc/resource/technical/document/programming_manual/6c/3a/cb/e7/e4/ea/44/9b/DM00046982.pdf/files/DM00046982.pdf/jcr:content/translations/en.DM00046982.pdf)
