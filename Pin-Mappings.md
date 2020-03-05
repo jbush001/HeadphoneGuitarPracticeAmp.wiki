@@ -2,7 +2,7 @@
 |------|-----|----------|-----------|-------|
 | PA2  |  10 | USART2_TX | AF7 | Debug UART |
 | PA3  |  11 | USART2_RX | AF7 | Debug UART |
-| PA8 |  32 | I2C2_SDA | AF4 | Control for codec |
+| PA8 |  30 | I2C2_SDA | AF4 | Control for codec |
 | PA9  |  31 | I2C2_SCL | AF4 |  |
 | PA13 |  37 | SWDIO | AF0 |
 | PA14 |  38 | SWCLK | AF0 |
