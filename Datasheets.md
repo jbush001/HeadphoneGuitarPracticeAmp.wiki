@@ -9,3 +9,4 @@
 * [WM8731 Datasheet](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Shields/WolfsonWM8731.pdf)
 * [SPX3819
 500mA Low-Noise LDO Voltage Regulator](https://www.maxlinear.com/ds/spx3819.pdf)
+* [2750 3.7 V Lithium-Ion Battery 350mAh](https://cdn-shop.adafruit.com/product-files/2750/LP552035_350MAH_3.7V_20150906.pdf)
