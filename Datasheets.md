@@ -6,6 +6,6 @@
 * [AN4989 STM32 microcontroller debug toolbox](https://www.st.com/content/ccc/resource/technical/document/application_note/group0/3d/a5/0e/30/76/51/45/58/DM00354244/files/DM00354244.pdf/jcr:content/translations/en.DM00354244.pdf)
 * [bq2409x Single-Input, Single Cell Li-Ion and Li-Pol Battery Charger](http://www.ti.com/lit/ds/symlink/bq24090.pdf)
 * [OPAx340 Single-Supply, Rail-to-Rail Operational Amplifiers](http://www.ti.com/lit/ds/symlink/opa340.pdf)
-* [WM8731 Datasheet](https://statics.cirrus.com/pubs/proDatasheet/WM8731_v4.9.pdf)
+* [WM8731 Datasheet](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Shields/WolfsonWM8731.pdf)
 * [SPX3819
 500mA Low-Noise LDO Voltage Regulator](https://www.maxlinear.com/ds/spx3819.pdf)
