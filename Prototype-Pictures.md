@@ -1,6 +1,6 @@
-I fabricated the boards using JLCPCB and printed the housings using a Creality Ender 3 and PLA filament. Note that there is one rework on the board, which I believe I incorporated into the schematic.
+I fabricated the boards using JLCPCB and printed the housings using a Creality Ender 3 and PLA filament. Note that there is one rework on the board, which I believe I incorporated into the schematic. There was a fair amount of warping on the enclosure when printed. It certainly didn't look as cool as the render. :)
 
-![pcb-top](https://github.com/jbush001/HeadphoneGuitarPracticeAmp/assets/1145212/4593d49b-88b8-4442-a81e-918ebb57dce5)
+![image](https://github.com/jbush001/HeadphoneGuitarPracticeAmp/assets/1145212/25455d81-07f2-4a5f-a531-318a09b8682b)
 ![pcb-bottom](https://github.com/jbush001/HeadphoneGuitarPracticeAmp/assets/1145212/4c4b879e-1950-425a-a7f1-31ec8b71aae6)
-![housing-outside](https://github.com/jbush001/HeadphoneGuitarPracticeAmp/assets/1145212/1db40880-65aa-4535-9560-635b934e36b9)
-![housing-inside](https://github.com/jbush001/HeadphoneGuitarPracticeAmp/assets/1145212/5c510cb2-e5ed-4934-9411-b0e334d20e98)
+![image](https://github.com/jbush001/HeadphoneGuitarPracticeAmp/assets/1145212/a820cff6-5fd3-46df-a37e-9de0c8ddc1b7)
+![image](https://github.com/jbush001/HeadphoneGuitarPracticeAmp/assets/1145212/7af1c518-6552-46b9-b577-8594de477e1f)
