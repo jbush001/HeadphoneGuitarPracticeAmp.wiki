@@ -1,4 +1,4 @@
-I fabricated the boards using JLCPCB and printed the housings using a Creality Ender 3 and PLA filament.
+I fabricated the boards using JLCPCB and printed the housings using a Creality Ender 3 and PLA filament. Note that there is one rework on the board, which I believe I incorporated into the schematic.
 
 ![pcb-top](https://github.com/jbush001/HeadphoneGuitarPracticeAmp/assets/1145212/4593d49b-88b8-4442-a81e-918ebb57dce5)
 ![pcb-bottom](https://github.com/jbush001/HeadphoneGuitarPracticeAmp/assets/1145212/4c4b879e-1950-425a-a7f1-31ec8b71aae6)
